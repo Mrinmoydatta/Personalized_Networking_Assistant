@@ -1,0 +1,27 @@
+[
+    {
+        "timestamp": "2026-07-15 13:51:02",
+        "conversation": "What inspired your interest in AI?",
+        "rating": "thumbs_up"
+    },
+    {
+        "timestamp": "2026-07-15 16:13:18",
+        "conversation": "The \"Pegasus\"",
+        "rating": "thumbs_up"
+    },
+    {
+        "timestamp": "2026-07-15 21:18:07",
+        "conversation": "Advisory Board: Google+",
+        "rating": "thumbs_up"
+    },
+    {
+        "timestamp": "2026-07-15 21:37:24",
+        "conversation": "Hello",
+        "rating": "thumbs_up"
+    },
+    {
+        "timestamp": "2026-07-15 22:05:07",
+        "conversation": "What inspired your interest in Artificial Intelligence?",
+        "rating": "thumbs_up"
+    }
+]
